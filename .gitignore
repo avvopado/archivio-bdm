@@ -1,0 +1,22 @@
+# Il plugin NON deve mai contenere dati dello studio o archivi.
+# La configurazione del collega vive in <RADICE>\00_CONFIG\, fuori dal repo.
+
+# Eventuali archivi o config copiati per errore nel repo
+**/00_CONFIG/
+**/00_INDICI/
+**/00_FUORI_PERIMETRO/
+**/00_DA_VERIFICARE/
+**/00_MODELLI/
+archivio.config.json
+scheda_profilo_ricerca.txt
+
+# PDF e schede (mai nel repo)
+*.pdf
+SCHEDE/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
+*.pyc

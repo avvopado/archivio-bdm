@@ -1,0 +1,22 @@
+{
+  "name": "archivio-bdm",
+  "version": "1.0.0",
+  "description": "Archivio locale di giurisprudenza di merito dalla Banca Dati di Merito (BDM) del Ministero della Giustizia. Ricerca e scarico delle sentenze via Claude in Chrome, indicizzazione forense disciplinata in Cowork. Configurabile per qualsiasi tribunale e materia mantenendo invariato lo schema logico-operativo.",
+  "author": {
+    "name": "Studio Legale Padovani"
+  },
+  "keywords": [
+    "giurisprudenza",
+    "banca-dati-merito",
+    "bdm",
+    "archivio-sentenze",
+    "tribunale",
+    "cowork",
+    "claude-in-chrome"
+  ],
+  "skills": [
+    "./skills/bdm-setup",
+    "./skills/bdm-ricerca",
+    "./skills/bdm-archivio"
+  ]
+}

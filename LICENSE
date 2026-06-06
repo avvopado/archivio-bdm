@@ -1,0 +1,44 @@
+archivio-bdm
+
+Copyright (c) 2026 Studio Legale Padovani e contributori del gruppo Giuristi AI.
+
+Quest'opera (skill, documentazione e template del plugin "archivio-bdm") e
+distribuita con licenza:
+
+    Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale
+    (CC BY-SA 4.0)
+
+Sei libero di:
+  - Condividere — riprodurre, distribuire, comunicare al pubblico, esporre in
+    pubblico, rappresentare, eseguire e recitare questo materiale con qualsiasi
+    mezzo e formato;
+  - Modificare — remixare, trasformare il materiale e basarti su di esso per le
+    tue opere, per qualsiasi fine, anche commerciale.
+
+Alle seguenti condizioni:
+  - Attribuzione — Devi riconoscere una menzione di paternita adeguata, fornire
+    un link alla licenza e indicare se sono state effettuate delle modifiche.
+  - Condividi allo stesso modo (ShareAlike) — Se remixi, trasformi il materiale
+    o ti basi su di esso, devi distribuire i tuoi contributi con la stessa
+    licenza del materiale originario.
+
+Nota dell'autore (spirito della condivisione): lo "strato configurabile" del
+plugin (archivio.config.json, materie, percorsi, perimetro, nome studio) e fatto
+per essere adattato liberamente. Lo "schema logico-operativo" descritto in
+docs/SCHEMA_INVARIANTE.md (sequenza, verifica MD5, log delle cancellazioni,
+stati, doppia archiviazione a indice, stop conditions) andrebbe preservato per
+non compromettere integrita e tracciabilita dell'archivio. Questa e una
+raccomandazione d'uso, non una restrizione ulteriore di licenza.
+
+Identificativo SPDX: CC-BY-SA-4.0
+Testo legale integrale e autorevole della licenza:
+    https://creativecommons.org/licenses/by-sa/4.0/legalcode.it
+Sintesi leggibile:
+    https://creativecommons.org/licenses/by-sa/4.0/deed.it
+
+IL MATERIALE E FORNITO "COSI COM'E", SENZA GARANZIE DI ALCUN TIPO. Gli autori non
+sono responsabili per usi non conformi alle condizioni d'uso della Banca Dati di
+Merito del Ministero della Giustizia ne per il trattamento di dati personali
+effettuato dall'utilizzatore. L'utilizzatore e tenuto a rispettare la normativa
+applicabile (incluso il GDPR) e ad archiviare di default le versioni
+pseudonimizzate dei provvedimenti.

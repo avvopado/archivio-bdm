@@ -1,0 +1,56 @@
+{
+  "_LEGGIMI": "Questo e il file di configurazione del TUO archivio. Lo genera il wizard /bdm-setup, ma puoi editarlo a mano. Ogni campo e spiegato in GUIDA_PERSONALIZZAZIONE.md. NON modificare lo schema logico (sequenza, MD5, stati, log): quello vive nelle skill ed e descritto in docs/SCHEMA_INVARIANTE.md. Questo file va salvato in <RADICE>\\00_CONFIG\\archivio.config.json, FUORI dal plugin, cosi gli aggiornamenti del plugin non lo sovrascrivono.",
+  "_versione_schema": "1.0.0",
+
+  "studio": {
+    "nome": "Studio Legale ___",
+    "foro_principale": "___"
+  },
+
+  "ambiente": {
+    "radice_locale": "C:\\Archivio_Giurisprudenza",
+    "downloads_path": "C:\\Users\\___\\Downloads",
+    "python_disponibile": false,
+    "poppler_disponibile": false,
+    "batch_size": 5
+  },
+
+  "ricerca_bdm": {
+    "autenticazione": "CIE",
+    "ufficio_filtro": "Tribunale di ___",
+    "tribunali_in_perimetro": ["___"],
+    "parole_chiave_controllate": [],
+    "note_ricerca": "Eventuali refusi della UI BDM da usare alla lettera, voci controllate preferite, ecc."
+  },
+
+  "materie": [
+    {
+      "codice": "01",
+      "cartella": "01_PRIMA_MATERIA",
+      "indice": "indice_prima_materia.csv",
+      "sottocartelle_pdf": []
+    }
+  ],
+
+  "progetti_multiforo": [],
+
+  "perimetro": {
+    "attivo": true,
+    "include_descrizione": "Descrivi qui cosa rientra nel tuo perimetro materiale.",
+    "esclude_descrizione": "Descrivi qui cosa va escluso e cancellato con log.",
+    "pattern_fuori_perimetro": [],
+    "pattern_classificazione_procedimentale": []
+  },
+
+  "rinomina": {
+    "template": "{data}_{ufficio}_SentN-{num}-{anno}_RG-{rg}-{annoRG}_Giud-{giudice}_{fattispecie}_{esito}.pdf",
+    "prefisso_ordinanza_cautelare": "OrdN-"
+  },
+
+  "indice": {
+    "header_csv": "\"ID\",\"Ufficio\",\"Giudice\",\"TipoProvvedimento\",\"NumeroProvvedimento\",\"AnnoProvvedimento\",\"RG\",\"DataProvvedimento\",\"DataPubblicazione\",\"Fattispecie\",\"Sottofattispecie\",\"DomandeLavoratore\",\"DifeseDatore\",\"FattiDecisivi\",\"NormeRichiamate\",\"Principio\",\"OnereDellaProva\",\"Esito\",\"TipoTutela\",\"Quantificazione\",\"PassaggiUtili\",\"UtilitaDifensiva\",\"ParoleChiaveStudio\",\"Stato\",\"PercorsoBDM\",\"NomeFileLocale\",\"IndiceRiferimento\"",
+    "encoding": "utf-8-bom",
+    "newline": "CRLF",
+    "numero_colonne": 27
+  }
+}

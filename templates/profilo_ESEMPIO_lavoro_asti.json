@@ -1,0 +1,97 @@
+{
+  "_LEGGIMI": "PROFILO DI ESEMPIO (reale): diritto del lavoro privato, Tribunale di Asti, taglio forense lato lavoratore. Usalo come riferimento o punto di partenza. Copialo in <RADICE>\\00_CONFIG\\archivio.config.json e adattalo, oppure lascia che il wizard /bdm-setup lo riusi. NON e il config attivo finche non lo copi nella radice del tuo archivio.",
+  "_versione_schema": "1.0.0",
+
+  "studio": {
+    "nome": "Studio Legale Padovani",
+    "foro_principale": "Asti"
+  },
+
+  "ambiente": {
+    "radice_locale": "C:\\Archivio_Giurisprudenza_Lavoro",
+    "downloads_path": "C:\\Users\\NOMEUTENTE\\Downloads",
+    "python_disponibile": true,
+    "poppler_disponibile": true,
+    "batch_size": 5
+  },
+
+  "ricerca_bdm": {
+    "autenticazione": "CIE",
+    "ufficio_filtro": "Tribunale di Asti",
+    "tribunali_in_perimetro": ["Asti"],
+    "parole_chiave_controllate": [
+      "LICENZIAMENTO",
+      "LICENZIAMENTO RITORSIVO",
+      "LICENZIAMENTO INDIVIDUALE",
+      "LICENZIAMENTO DIRIGENTE",
+      "LICENZIAMENTO ORALE",
+      "LICENZIMENTO DISCIPLINARE"
+    ],
+    "note_ricerca": "ATTENZIONE: la voce 'LICENZIMENTO DISCIPLINARE' contiene un refuso nella UI BDM. Usarla alla lettera, senza correggerla. Privilegiare le voci controllate; passare al full-text (filtro Testo) solo se insufficienti."
+  },
+
+  "materie": [
+    { "codice": "01", "cartella": "01_LICENZIAMENTI", "indice": "indice_Asti_licenziamenti.csv",
+      "sottocartelle_pdf": ["GMO","GMS_Disciplinare","Giusta_Causa","Licenziamento_Orale","Ritorsivo","Discriminatorio","Comporto","Nullita_Inefficacia","Tutela_Reintegratoria","Tutela_Indennitaria","Dirigente","Da_Verificare","Fuori_Perimetro"] },
+    { "codice": "02", "cartella": "02_DIFFERENZE_RETRIBUTIVE", "indice": "indice_Asti_differenze_retributive.csv", "sottocartelle_pdf": [] },
+    { "codice": "03", "cartella": "03_INQUADRAMENTO", "indice": "indice_Asti_inquadramento.csv", "sottocartelle_pdf": [] },
+    { "codice": "04", "cartella": "04_SOMMINISTRAZIONE_IRREGOLARE", "indice": "indice_Asti_somministrazione_irregolare.csv", "sottocartelle_pdf": [] },
+    { "codice": "05", "cartella": "05_TRASFERIMENTO", "indice": "indice_Asti_trasferimento.csv", "sottocartelle_pdf": [] },
+    { "codice": "06", "cartella": "06_DEMANSIONAMENTO", "indice": "indice_Asti_demansionamento.csv", "sottocartelle_pdf": [] },
+    { "codice": "07", "cartella": "07_MOBBING_STRAINING", "indice": "indice_Asti_mobbing_straining.csv", "sottocartelle_pdf": [] },
+    { "codice": "08", "cartella": "08_LAVORO_NERO", "indice": "indice_Asti_lavoro_nero.csv", "sottocartelle_pdf": [] },
+    { "codice": "09", "cartella": "09_INFORTUNI_MALATTIE_PROFESSIONALI", "indice": "indice_Asti_infortuni_malattie.csv", "sottocartelle_pdf": [] },
+    { "codice": "10", "cartella": "10_PREVIDENZA", "indice": "indice_Asti_previdenza.csv", "sottocartelle_pdf": [] },
+    { "codice": "11", "cartella": "11_CONDOTTA_ANTISINDACALE", "indice": "indice_Asti_condotta_antisindacale.csv", "sottocartelle_pdf": [] },
+    { "codice": "12", "cartella": "12_ANTIDISCRIMINATORIO", "indice": "indice_Asti_antidiscriminatorio.csv", "sottocartelle_pdf": [] },
+    { "codice": "13", "cartella": "13_QUALIFICAZIONE_RAPPORTO", "indice": "indice_Asti_qualificazione_rapporto.csv", "sottocartelle_pdf": [] },
+    { "codice": "14", "cartella": "14_PROVVEDIMENTI_CAUTELARI", "indice": "indice_Asti_provvedimenti_cautelari.csv",
+      "sottocartelle_pdf": ["Sequestro_Conservativo","Provvedimenti_Urgenza_700"] }
+  ],
+
+  "progetti_multiforo": [
+    {
+      "nome": "Licenziamento ritorsivo",
+      "cartella": "MULTIFORO\\LICENZIAMENTO_RITORSIVO",
+      "indice": "indice_multiforo_licenziamento_ritorsivo.csv",
+      "sottocartelle_pdf": ["Asti","Bologna","Da_Verificare","Fuori_Perimetro","Genova","Milano","Napoli","Roma","Torino"]
+    }
+  ],
+
+  "perimetro": {
+    "attivo": true,
+    "include_descrizione": "Tutte le controversie individuali e collettive del lavoro subordinato privato (licenziamenti, differenze retributive, inquadramento, somministrazione irregolare, trasferimento, demansionamento, mobbing/straining, lavoro nero/grigio, infortuni e malattie professionali del lavoratore privato, condotta antisindacale ex art. 28 L. 300/1970, antidiscriminatorio nel lavoro privato, qualificazione del rapporto, abusiva reiterazione contratti a termine). PERTINENTE SECONDARIO: Fondo di Garanzia INPS ex art. 1 L. 297/1982 per TFR di lavoratore privato con datore fallito; indennizzo L. 210/1992 per vaccinazioni obbligatorie correlate al lavoro dipendente privato; NASpI con questioni di giusta causa di dimissioni.",
+    "esclude_descrizione": "Pubblico impiego, Carta del Docente, previdenza pura non collegata al rapporto di lavoro dipendente, opposizioni ad ordinanze ingiunzione INPS, opposizioni ad iscrizioni ipotecarie INPS-Riscossione, procedure concorsuali, provvedimenti del Giudice dell'Esecuzione.",
+    "pattern_fuori_perimetro": [
+      { "nome": "PATTERN_CARTA_DOCENTE", "regex": "carta\\W{0,40}docente|bonus\\s+docent|107/2015\\W{0,200}docent", "categoria": "Pubblico impiego scolastico" },
+      { "nome": "PATTERN_ATA", "regex": "personale\\s+(amministrativo|ATA)|collaboratore\\s+scolastico|art\\.?\\s*485\\s*(del)?\\s*D\\.?\\s*Lgs\\.?\\s*n\\.?\\s*297/1994|ricostruzione\\s+(della\\s+)?carriera\\s+ATA|amministrazione\\s+scolastica", "categoria": "Pubblico impiego ATA" },
+      { "nome": "PATTERN_GESTIONE_AUTONOMI", "regex": "Gestione\\s+(Commercio|Commercianti|Agricoli|Artigiani|Artigiana|Separata)|opposizione\\W{0,30}avviso\\s+di\\s+addebito\\s+INPS", "categoria": "Previdenza pura lavoratore autonomo" },
+      { "nome": "PATTERN_ORD_INGIUNZIONE", "regex": "opposizione\\s+(a|ad)\\s+ordinanza[-\\s]ingiunzione|opposizione\\s+(a|ad)\\s+verbale\\s+(?:unico\\s+)?di\\s+accertamento\\s+ITL", "categoria": "Opposizione ordinanza-ingiunzione" },
+      { "nome": "PATTERN_PROC_CONCORSUALE", "regex": "liquidazione\\s+giudiziale|fallimento\\W{0,30}aperto|d\\.?\\s*lgs\\.?\\s*n?\\.?\\s*14/2019|sentenza\\s+dichiarativa", "categoria": "Procedura concorsuale" },
+      { "nome": "PATTERN_GE_ESECUZIONE", "regex": "Giudice\\s+dell['’]Esecuzione|G\\.E\\.\\s+|procedimento\\s+esecutivo", "categoria": "Provvedimento Giudice Esecuzione" },
+      { "nome": "PATTERN_NASPI_DIMISSIONI", "regex": "NASpI.{0,200}dimissioni\\s+per\\s+giusta\\s+causa|dimissioni.{0,80}giusta\\s+causa.{0,80}NASpI", "categoria": "INCLUDE come PERTINENTE SECONDARIO - materia 10_PREVIDENZA" }
+    ],
+    "pattern_classificazione_procedimentale": [
+      { "nome": "PATTERN_SENTENZA_HEADER", "regex": "Sentenza\\s+n\\.\\s*\\d+/\\d+\\s+pubbl\\.\\s+il\\s+\\d{2}/\\d{2}/\\d{4}", "tipo": "sentenza_archivio" },
+      { "nome": "PATTERN_SENTENZA_FORMA", "regex": "ha\\s+pronunciato\\s+la\\s+seguente\\s*\\n*\\s*SENTENZA", "tipo": "sentenza_archivio" },
+      { "nome": "PATTERN_DISPOSITIVO_SEP", "regex": "pronunciato\\s+sentenza\\s+mediante\\s+lettura\\s+del\\s+seguente\\s*\\n*\\s*DISPOSITIVO", "tipo": "cancella_dispositivo_separato" },
+      { "nome": "PATTERN_CAUTELARE_SEQUESTRO", "regex": "sequestro\\s+conservativo|art\\.?\\s*671\\s+c\\.?p\\.?c\\.?|autorizza.{0,40}sequestro\\s+conservativo|rigetta.{0,40}domanda\\s+cautelare.{0,100}sequestro", "tipo": "materia_14_sequestro" },
+      { "nome": "PATTERN_CAUTELARE_700", "regex": "art\\.?\\s*700\\s+c\\.?p\\.?c\\.?|provvedimento\\s+d['’]\\s*urgenza|ricorso\\s+ex\\s+art\\.?\\s*700\\s+c\\.?p\\.?c\\.?|periculum\\s+in\\s+mora.{0,200}fumus\\s+boni\\s+iuris", "tipo": "materia_14_700" },
+      { "nome": "PATTERN_VERBALE_UDIENZA", "regex": "Verbale\\s+(di|della?)\\s+(prima\\s+)?udienza|Verbale\\s+della\\s+causa", "tipo": "cancella_procedimentale" },
+      { "nome": "PATTERN_FISSAZIONE", "regex": "Fissazione\\s+udienza|Designazione\\s+giudice|fissa\\s+per\\s+(la\\s+)?(prima\\s+)?udienza|fissa\\s+per\\s+gli\\s+incombenti", "tipo": "cancella_procedimentale" },
+      { "nome": "PATTERN_ORDINANZA_ISTRUT", "regex": "scioglimento\\s+della?\\s+riserva|ammette\\s+(la|le)\\s+prove?\\s+(orali?|testimoniali?|documentali?)", "tipo": "cancella_procedimentale" }
+    ]
+  },
+
+  "rinomina": {
+    "template": "{data}_{ufficio}_SentN-{num}-{anno}_RG-{rg}-{annoRG}_Giud-{giudice}_{fattispecie}_{esito}.pdf",
+    "prefisso_ordinanza_cautelare": "OrdN-"
+  },
+
+  "indice": {
+    "header_csv": "\"ID\",\"Ufficio\",\"Giudice\",\"TipoProvvedimento\",\"NumeroProvvedimento\",\"AnnoProvvedimento\",\"RG\",\"DataProvvedimento\",\"DataPubblicazione\",\"Fattispecie\",\"Sottofattispecie\",\"DomandeLavoratore\",\"DifeseDatore\",\"FattiDecisivi\",\"NormeRichiamate\",\"Principio\",\"OnereDellaProva\",\"Esito\",\"TipoTutela\",\"Quantificazione\",\"PassaggiUtili\",\"UtilitaDifensiva\",\"ParoleChiaveStudio\",\"Stato\",\"PercorsoBDM\",\"NomeFileLocale\",\"IndiceRiferimento\"",
+    "encoding": "utf-8-bom",
+    "newline": "CRLF",
+    "numero_colonne": 27
+  }
+}

@@ -1,0 +1,47 @@
+========================================================================
+SCHEDA FORENSE - PROVVEDIMENTO DI MERITO
+========================================================================
+[Compilare un campo per riga. La base del nome di questa scheda DEVE
+coincidere con la base del nome del PDF (stessa stringa, estensione .txt).
+I campi qui sotto alimentano la riga di indice a 27 colonne.]
+
+--- IDENTIFICAZIONE ---
+ID:
+Ufficio:
+Giudice:
+TipoProvvedimento:            (Sentenza | Sentenza non definitiva ex art. 429 c.p.c. | Ordinanza cautelare ex art. 671 c.p.c. | Ordinanza ex art. 700 c.p.c.)
+NumeroProvvedimento:
+AnnoProvvedimento:
+RG:
+DataProvvedimento:           (data udienza/pronuncia, ISO AAAA-MM-GG)
+DataPubblicazione:           (ISO AAAA-MM-GG; se stimata da metadati dichiararlo in Note operative)
+
+--- INQUADRAMENTO ---
+Materia:                     (primaria; se cumulativa indicare anche secondaria con etichetta)
+Fattispecie:
+Sottofattispecie:
+
+--- CONTENUTO DECISORIO ---
+DomandeLavoratore:
+DifeseDatore:
+FattiDecisivi:
+NormeRichiamate:             (standard: "art. N c. M legge/codice del GG/MM/AAAA n. XX")
+Principio:                   (massima sintetica, autonoma e ricercabile)
+OnereDellaProva:
+Esito:                       (iniziare con macro-categoria: Accolto | Accolto parzialmente | Rigettato | Rigettato integralmente | Cessata materia | Inammissibile)
+TipoTutela:
+Quantificazione:
+
+--- UTILITA FORENSE ---
+PassaggiUtili:
+UtilitaDifensiva:
+ParoleChiaveStudio:
+
+--- TRACCIABILITA ---
+Stato:                       (COMPLETO | PARZIALE | DUPLICATO | ARRESTATO | FUORI_PERIMETRO)
+PercorsoBDM:
+NomeFileLocale:
+IndiceRiferimento:
+Lettura motivazione:         (integrale | dispositivo+estratti; dichiarare per sentenze lunghe)
+Note operative:              (stime da metadati, archiviazione cumulativa, anomalie, ecc.)
+========================================================================
